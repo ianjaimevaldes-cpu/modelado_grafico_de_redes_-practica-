@@ -15,9 +15,10 @@ def leer_ScienceGallery():
 
     #saca el grupo de componentes connectados mas largo
     comp_conex_maxima = max(nx.connected_components(G), key = len )
-    len(comp_conex_maxima)
+    ccm = len(comp_conex_maxima)
 
-    print(comp_conex_maxima)
+    print(ccm)
+    
 
     plt.figure(figsize = (10,10))
 
